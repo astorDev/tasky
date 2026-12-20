@@ -73,6 +73,22 @@ body {
   text-transform: uppercase;
 }
 
+.fc .fc-day-header-german,
+.fc .fc-day-header-english {
+  display: block;
+}
+
+.fc .fc-day-header-german {
+  font-size: 1rem;
+}
+
+.fc .fc-day-header-english {
+  font-size: 0.7rem;
+  font-weight: 400;
+  letter-spacing: normal;
+  text-transform: none;
+}
+
 .fc .fc-timegrid-slot-label {
   color: #827b98;
   font-size: 0.78rem;

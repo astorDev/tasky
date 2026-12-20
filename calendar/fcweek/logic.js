@@ -37,6 +37,7 @@ window.bufferCalendar = {
       expandRows: true,
       firstDay: 1,
       dayHeaderFormat: { weekday: "long" },
+      dayHeaderContent: (arg) => window.calendarLocale.dayHeaderContent(arg),
       slotLabelFormat: {
         hour: "2-digit",
         minute: "2-digit",
