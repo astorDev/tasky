@@ -1,0 +1,111 @@
+:root {
+  color-scheme: light;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #f5f2ff;
+  color: #24213b;
+}
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  background:
+    radial-gradient(ellipse at 10% 5%, #e9d8ff 0, transparent 38%),
+    radial-gradient(ellipse at 95% 95%, #d2f6f1 0, transparent 36%),
+    #f8f7fc;
+  padding: 18px;
+  box-sizing: border-box;
+}
+
+#calendar {
+  height: 100%;
+  overflow: hidden;
+  border: 1px solid #e8e4f2;
+  border-radius: 22px;
+  background: rgb(255 255 255 / 92%);
+  box-shadow: 0 18px 55px rgb(52 39 91 / 12%);
+}
+
+.fc {
+  --fc-border-color: #ece9f4;
+  --fc-page-bg-color: transparent;
+  --fc-neutral-bg-color: #faf9fd;
+  --fc-today-bg-color: transparent;
+  --fc-now-indicator-color: #f05c89;
+  height: 100%;
+}
+
+.fc .fc-toolbar {
+  padding: 16px 20px 12px;
+  margin: 0;
+  background: linear-gradient(110deg, #714be8, #9d5de4 58%, #e677b1);
+}
+
+.fc .fc-button-primary {
+  border-color: rgb(255 255 255 / 30%);
+  background: rgb(255 255 255 / 16%);
+  box-shadow: none;
+  text-transform: capitalize;
+}
+
+.fc .fc-button-primary:hover,
+.fc .fc-button-primary:focus {
+  border-color: rgb(255 255 255 / 55%);
+  background: rgb(255 255 255 / 28%);
+  box-shadow: none;
+}
+
+.fc .fc-button-primary:disabled {
+  border-color: rgb(255 255 255 / 20%);
+  background: rgb(255 255 255 / 12%);
+}
+
+.fc .fc-col-header-cell {
+  padding: 12px 0;
+  background: #fbfaff;
+  color: #554c72;
+  font-size: 0.9rem;
+  font-weight: 650;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+.fc .fc-timegrid-slot-label {
+  color: #827b98;
+  font-size: 0.78rem;
+}
+
+.fc .fc-event-title,
+.fc .fc-event-time {
+  display: block;
+}
+
+.fc .fc-scrollgrid,
+.fc .fc-scrollgrid-section > td {
+  border: 0;
+}
+
+@media (max-width: 700px) {
+  body {
+    padding: 8px;
+  }
+
+  #calendar {
+    border-radius: 14px;
+  }
+
+  .fc .fc-toolbar {
+    padding: 12px 10px 8px;
+  }
+
+  .fc .fc-toolbar-title {
+    font-size: 1rem;
+  }
+
+  .fc .fc-col-header-cell {
+    font-size: 0.7rem;
+  }
+}
